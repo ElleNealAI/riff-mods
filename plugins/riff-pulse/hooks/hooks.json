@@ -1,0 +1,4 @@
+{
+  "description": "The riff-pulse hooks module",
+  "modules": ["./register.js"]
+}

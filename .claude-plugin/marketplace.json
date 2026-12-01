@@ -1,0 +1,11 @@
+{
+  "name": "riff-mods",
+  "owner": { "name": "Elle Neal" },
+  "plugins": [
+    {
+      "name": "riff-pulse",
+      "source": "./plugins/riff-pulse",
+      "description": "Counts Claude's tool calls, shows the count beside the spinner, and adds a /pulse command"
+    }
+  ]
+}

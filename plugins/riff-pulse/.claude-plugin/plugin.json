@@ -1,0 +1,6 @@
+{
+  "name": "riff-pulse",
+  "version": "0.1.0",
+  "description": "Counts Claude's tool calls, shows the count beside the spinner, and adds a /pulse command",
+  "author": { "name": "Elle Neal" }
+}
